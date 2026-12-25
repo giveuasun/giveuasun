@@ -1,46 +1,72 @@
-# `giveuasun`
+# `giveuasun` · BA8ARG
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=giveuasun&fontSize=65&fontColor=ffffff&color=0:141e30,50:243b55,100:000000&stroke=64748b&strokeWidth=1&desc=Mathematics%20%7C%20Computer%20Science%20%7C%20Software%20Defined%20Radio&descSize=15&descAlignY=70&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&text=BA8ARG&fontSize=75&fontColor=ffffff&color=0:020617,40:172554,75:164e63,100:020617&stroke=38bdf8&strokeWidth=1&desc=SCIENCE%20%7C%20RADIO%20%7C%20MATHEMATICS%20%7C%20ASTRONOMY&descSize=14&descAlignY=72&animation=fadeIn" width="100%" />
 
-### Exploring the world through mathematics, computation and signals.
-### 以数学、计算与信号探索世界。
+### Exploring the Universe Through Science and Radio.
+### 以科学与无线电探索宇宙。
+
+**Amateur Radio Operator · BA8ARG**
 
 [![GitHub](https://img.shields.io/badge/GitHub-giveuasun-181717?style=flat-square&logo=github)](https://github.com/giveuasun)
-[![Focus](https://img.shields.io/badge/Focus-SDR-00A6A6?style=flat-square)](https://github.com/giveuasun)
-[![Interests](https://img.shields.io/badge/Interests-Math%20%26%20CS-5865F2?style=flat-square)](https://github.com/giveuasun)
+[![Amateur Radio](https://img.shields.io/badge/Amateur%20Radio-BA8ARG-0D9488?style=flat-square&logo=hamradio&logoColor=white)](https://github.com/giveuasun)
+[![Interests](https://img.shields.io/badge/Interests-Science%20%26%20Engineering-2563EB?style=flat-square)](https://github.com/giveuasun)
 
 </div>
 
 ---
 
-## 🧬 About Me | 关于我
+## 🌌 About Me | 关于我
 
 **EN**
 
-I'm an independent learner fascinated by the underlying principles of the world. My interests lie at the intersection of mathematics, computer science, and software defined radio.
+I'm an independent learner and amateur radio operator (BA8ARG), fascinated by the fundamental principles of the universe.
 
-I enjoy exploring abstract theories, understanding how systems work, and turning ideas into practical implementations.
+My interests span mathematics, computer science, software defined radio, amateur radio, and astronomy.
+
+From mathematical abstractions to electromagnetic waves, from algorithms to the stars, I enjoy exploring the connections between science, technology, and the physical world.
 
 **中文**
 
-我是一名热衷于探索事物底层原理的独立学习者，对数学、计算机科学与软件定义无线电的交叉领域充满兴趣。
+我是一名独立学习者与业余无线电爱好者，呼号 **BA8ARG**。
 
-我喜欢研究抽象理论，理解系统的运行机制，并尝试将思想与理论转化为实际的工程实现。
+我对数学、计算机科学、软件定义无线电、业余无线电以及天文学有着浓厚的兴趣。
+
+从抽象的数学理论到电磁波，从计算机算法到浩瀚星空，我热衷于探索科学、技术与物理世界之间的联系。
 
 ---
 
-## 📡 Research Interests | 研究兴趣
+## 🔭 Fields of Interest | 兴趣领域
 
-### Software Defined Radio | 软件定义无线电
+### 📡 Software Defined Radio & DSP | 软件定义无线电与数字信号处理
 
-- Digital Signal Processing (DSP) | 数字信号处理
 - Software Defined Radio (SDR) | 软件定义无线电
-- RF Systems & Wireless Communication | 射频系统与无线通信
-- Modulation & Demodulation | 调制与解调
-- Fourier Transform & Spectral Analysis | 傅里叶变换与频谱分析
-- GNU Radio & Signal Processing Systems | GNU Radio 与信号处理系统
+- Digital Signal Processing | 数字信号处理
+- Fourier Transform & FFT | 傅里叶变换与快速傅里叶变换
+- RF Engineering | 射频工程
+- Wireless Communication | 无线通信
+- GNU Radio | GNU Radio 信号处理平台
+
+### 📻 Amateur Radio | 业余无线电
+
+**Callsign: BA8ARG**
+
+- Amateur Radio Communications | 业余无线电通信
+- HF / VHF / UHF | 短波、甚高频与特高频通信
+- Antenna Theory & Design | 天线理论与设计
+- Radio Propagation | 无线电波传播
+- Digital Modes | 数字通信模式
+- Radio Experimentation | 无线电技术实验
+
+### 🌠 Astronomy & Astrophysics | 天文学与天体物理学
+
+- Observational Astronomy | 观测天文学
+- Radio Astronomy | 射电天文学
+- Celestial Mechanics | 天体力学
+- Astrophysics | 天体物理学
+- Cosmology | 宇宙学
+- Space Science | 空间科学
 
 ### ∑ Mathematics | 数学
 
@@ -66,7 +92,7 @@ I enjoy exploring abstract theories, understanding how systems work, and turning
 
 <div align="center">
 
-**Programming Languages | 编程语言**
+**Programming | 编程**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -76,13 +102,13 @@ I enjoy exploring abstract theories, understanding how systems work, and turning
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+**Radio & Engineering | 无线电与工程**
+
 ![GNU Radio](https://img.shields.io/badge/GNU%20Radio-FF6F00?style=for-the-badge&logoColor=white)
-
-**Development Environment | 开发环境**
-
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
 </div>
 
@@ -102,35 +128,41 @@ I enjoy exploring abstract theories, understanding how systems work, and turning
 
 ---
 
-## 🧠 Philosophy | 思考与理念
+## 🧭 Philosophy | 理念
 
 <div align="center">
 
-### "From Mathematics to Signals, From Theory to Reality."
+### "From the smallest signals to the largest structures of the universe."
 
-### 从数学到信号，从理论到现实。
-
-<br/>
-
-> Mathematics reveals the structure of the universe.
->
-> Computer science gives us the tools to understand and build.
->
-> Signals connect us to the physical world.
+### 从微弱的电磁信号，到浩瀚宇宙的宏大结构。
 
 <br/>
 
-> 数学揭示宇宙的结构。
+> Mathematics describes the laws of nature.
 >
-> 计算机科学赋予我们理解与构建的工具。
+> Computer science gives us the power to compute.
 >
-> 信号将我们与真实的物理世界连接起来。
+> Radio connects us across space.
+>
+> Astronomy reminds us how vast the universe is.
 
 <br/>
 
-**STAY CURIOUS · THINK DEEPLY · KEEP EXPLORING**
+> 数学描述自然规律。
+>
+> 计算机科学赋予我们计算的力量。
+>
+> 无线电让我们跨越空间建立联系。
+>
+> 天文学让我们认识宇宙的浩瀚。
 
-**保持好奇 · 深入思考 · 探索未知**
+<br/>
+
+**73 DE BA8ARG**
+
+*Stay curious. Keep exploring.*
+
+保持好奇，永远探索。
 
 </div>
 
@@ -138,8 +170,10 @@ I enjoy exploring abstract theories, understanding how systems work, and turning
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,100:243b55&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:164e63&height=110&section=footer" width="100%" />
 
-*Thanks for stopping by. 感谢你的到访。*
+*Thanks for visiting my corner of the universe.*
+
+*感谢来到我的宇宙角落。*
 
 </div>
