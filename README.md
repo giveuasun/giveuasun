@@ -8,10 +8,12 @@
   <b>业余无线电爱好者 · 数字信号处理 · 深空通信探索者</b>
 </p>
 
-<p align="center">
-  ![Callsign](https://img.shields.io/badge/CALLSIGN-BA8ARG-0EA5E9?style=for-the-badge)
-  ![SDR](https://img.shields.io/badge/FOCUS-SDR-0369A1?style=for-the-badge)
-  ![Deep Space](https://img.shields.io/badge/INTEREST-DEEP%20SPACE-312E81?style=for-the-badge)
+
+
+ <p align="center">
+  <img src="https://img.shields.io/badge/CALLSIGN-BA8ARG-0EA5E9?style=for-the-badge" alt="Callsign BA8ARG" />
+  <img src="https://img.shields.io/badge/FOCUS-SDR-0369A1?style=for-the-badge" alt="SDR" />
+  <img src="https://img.shields.io/badge/INTEREST-DEEP%20SPACE-312E81?style=for-the-badge" alt="Deep Space" />
 </p>
 
 ---
